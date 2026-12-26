@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Pierre Mandon</title>
+<meta name="description" content="Pierre Mandon, economist at the World Bank Group and Research Fellow at CERDI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="top" aria-label="Main">
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="side"><span></span><span></span><span></span></button>
+<span class="brand">Pierre Mandon</span>
+<div class="links"><a href="index.html">Home</a><a href="research.html">Research</a><a href="policy.html">Policy work</a><a href="book.html">Book</a><a href="contact.html" class=active aria-current=page>Contact</a></div>
+</nav>
+<aside class="side" id="side">
+<div class="mono" aria-hidden="true">PM</div>
+<p class="name">Pierre Mandon</p>
+<p class="title">Economist</p>
+<p class="affil">World Bank Group<br>Research Fellow, CERDI</p>
+<div class="social"><a href="https://scholar.google.com/citations?user=whbGAAcAAAAJ&amp;hl=fr">Google Scholar</a><a href="https://orcid.org/0000-0002-4201-0966">ORCID</a><a href="https://www.researchgate.net/profile/Pierre-Mandon">ResearchGate</a><a href="https://fr.linkedin.com/pub/pierre-mandon/20/3a4/555">LinkedIn</a><a href="https://github.com/PiMandon">GitHub</a></div>
+<p class="cvlink"><a href="https://drive.google.com/file/d/0B12A54MQJcS7YXU1Y0xPSkUtNWs/view?usp=sharing&amp;resourcekey=0-M6kPKDe4V6lG-Xa0Gf1fVA">CV (Dec. 2026)</a></p>
+<nav class="mnav" aria-label="Pages"><a href="index.html">Home</a><a href="research.html">Research</a><a href="policy.html">Policy work</a><a href="book.html">Book</a><a href="contact.html" class=active aria-current=page>Contact</a></nav>
+</aside>
+<main class="main">
+<h1>Contact</h1>
+<div class="contact">
+<p class="label">Email</p>
+<p>pmandon [at] worldbank.org</p>
+<p class="label">Affiliations</p>
+<p><a href="https://www.worldbank.org/">World Bank Group</a>, Economic Policy, Fiscal Policy &amp; Growth<br><a href="https://cerdi.uca.fr/">CERDI</a>, Université Clermont Auvergne</p>
+<p class="label">Profiles</p>
+<div class="paper-links"><a href="https://scholar.google.com/citations?user=whbGAAcAAAAJ&amp;hl=fr">Google Scholar</a><a href="https://orcid.org/0000-0002-4201-0966">ORCID</a><a href="https://www.researchgate.net/profile/Pierre-Mandon">ResearchGate</a><a href="https://blogs.worldbank.org/en/team/p/pierre-mandon">World Bank Blogs</a><a href="https://fr.linkedin.com/pub/pierre-mandon/20/3a4/555">LinkedIn</a><a href="https://github.com/PiMandon">GitHub</a></div>
+</div>
+<footer>Pierre Mandon · World Bank Group and CERDI · The views expressed here are my own.</footer>
+</main>
+<script>{
+const b=document.getElementById('burger'),s=document.getElementById('side');
+b.addEventListener('click',()=>{const o=s.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+}</script>
+</body>
+</html>
