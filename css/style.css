@@ -13,7 +13,7 @@ nav.top{position:fixed;inset:0 0 auto 0;height:var(--nav);z-index:20;background:
 .burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
 .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger.open span:nth-child(2){opacity:0}.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .side{border-right:1px solid var(--line);position:fixed;top:var(--nav);left:0;width:var(--side);height:calc(100% - var(--nav));overflow-y:auto;padding:2rem 1.5rem;background:var(--bg);display:flex;flex-direction:column;align-items:center;text-align:center;z-index:10}
-.mono{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#a3191f,#5a0a0d);color:var(--ink);font:700 50px "Cormorant Garamond",Georgia,serif;border:3px solid var(--steel);box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--line),0 10px 24px #000a;margin-bottom:1.2rem}
+.mono{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:45% 40%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#a3191f,#5a0a0d);color:var(--ink);font:700 50px "Cormorant Garamond",Georgia,serif;border:3px solid var(--steel);box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--line),0 10px 24px #000a;margin-bottom:1.2rem}
 .name{font:700 24px "Cormorant Garamond",Georgia,serif;color:var(--ink);margin:0 0 .15rem;line-height:1.25}
 .title{margin:0;color:var(--muted)}
 .affil{margin:.1rem 0 1rem;font-size:14px;color:var(--muted);line-height:1.5}
